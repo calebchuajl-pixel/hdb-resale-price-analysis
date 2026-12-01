@@ -75,9 +75,12 @@ The red diagonal line represents perfect predictions. The model captures
 the general relationship between actual and predicted prices but tends
 to underpredict some high-value transactions.
 
+![Actual vs Predicted Prices](Actual%20vs%20Predicted%20Price.png)
+
 ### Prediction Errors vs Predicted Prices
 
 Prediction errors are distributed around zero, but their spread varies
 across predicted price levels, suggesting non-constant error variance.
 
+![Prediction Errors](Predicted%20Error%20vs%20Predicted%20Price.png)
 
