@@ -66,3 +66,18 @@ The script includes the exploratory analysis, six regression specifications, eco
 ## AI acknowledgement
 
 ChatGPT was used extensively as an interactive learning assistant for coding guidance, econometric explanations, debugging, and interpretation. This is a self-directed learning project completed with AI assistance, not a claim of wholly unaided programming.
+
+## Model Visualisations
+
+### Actual vs Predicted Resale Prices
+
+The red diagonal line represents perfect predictions. The model captures
+the general relationship between actual and predicted prices but tends
+to underpredict some high-value transactions.
+
+### Prediction Errors vs Predicted Prices
+
+Prediction errors are distributed around zero, but their spread varies
+across predicted price levels, suggesting non-constant error variance.
+
+
