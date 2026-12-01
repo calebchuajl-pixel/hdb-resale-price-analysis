@@ -58,7 +58,7 @@ The linear models do not capture all property-specific characteristics, such as 
 ## Reproducing the analysis
 
 1. Install R and the packages `tidyverse`, `car`, `broom`, `lmtest`, and `sandwich`.
-2. Place `HDB_Resale.csv` and `HDB_Analysis_Organised_Corrected.R` in the same working directory.
+2. Place `HDB_Resale.csv` and `HDB_Analysis_GitHub` in the same working directory.
 3. Set that directory as the R working directory and run the script in order.
 
 The script includes the exploratory analysis, six regression specifications, econometric diagnostics, prediction metrics, and diagnostic plots. Package installation is required only once.
