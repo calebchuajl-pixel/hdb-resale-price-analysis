@@ -10,6 +10,12 @@ The project was undertaken to learn R through hands-on analysis of real-world da
 
 ## Data and preparation
 
+**Data source:** Singapore Housing & Development Board (HDB), *Resale Flat Prices Based on Registration Date from Jan-2017 Onwards*, available through [data.gov.sg](https://data.gov.sg/).
+
+**Dataset coverage:** January 2017 – October 2026 (243,874 transactions).
+
+The analysis uses a fixed snapshot of the dataset ending in October 2026. As the official dataset is updated regularly, downloading the latest version may produce different observations and regression results.
+
 The dataset contains transaction prices and housing characteristics including town, flat type, floor area, storey range, remaining lease, and flat model. The dependent variable is **resale price (SGD)**.
 
 For regression analysis, storey ranges were represented by their midpoints (e.g., `10 TO 12` → `11`), and remaining lease durations were converted from years and months into decimal years. Town, flat type, and flat model were treated as categorical predictors.
